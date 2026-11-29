@@ -15,8 +15,8 @@ redirect_from:
 
 ## Peer Review
 
-- **Conference reviewer:** ICASSP (2023–2025), IJCNN (2022–2025), ICMR (2023), and Interspeech (2024).
-- **Journal reviewer:** *Information Sciences*; *IEEE Transactions on Circuits and Systems for Video Technology*; *IEEE/ACM Transactions on Audio, Speech, and Language Processing*.
+- **Conference reviewer:** ICASSP (2023–2026), IJCNN (2022–2025), ICMR (2023), and Interspeech (2024–2026).
+- **Journal reviewer:** *Information Sciences*; *IEEE Transactions on Circuits and Systems for Video Technology*; *IEEE Transactions on Audio, Speech, and Language Processing*.
 
 ## Professional Memberships
 
