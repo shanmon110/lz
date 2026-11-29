@@ -88,7 +88,7 @@ Zhe Li is a Postdoctoral Fellow in Electrical Engineering at [Stanford Universit
 - **Best Student Paper Runner-Up Award**, Pacific Rim International Conference on Artificial Intelligence (PRICAI 2024), November 2024
 - **Merit Award**, Zhejiang–Hong Kong–Macao Youth Entrepreneurship and Innovation Competition, 2023 (project lead)
 - [**Outstanding Scientific and Technological Achievement Award**](https://mp.weixin.qq.com/s/HgcGxSYnunYZaDQIU7Tjuw), Chinese Association for Artificial Intelligence (CAAI), October 2020
-- **Top 100 Teams Award**, Intel Cup's Inaugural Chinese Graduate Student Artificial Intelligence Innovation Competition, June 2019
+- **Top 100 Teams Award**, Intel Cup's inaugural China Graduate AI Innovation Competition, 2019 (team lead)
 
 <h2 id="patents"><span class="section-emoji" aria-hidden="true">📜</span> Patents</h2>
 
