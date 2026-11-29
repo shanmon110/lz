@@ -94,4 +94,4 @@ Zhe Li is a Postdoctoral Fellow in Electrical Engineering at [Stanford Universit
 
 - Zunwang Ke, **Zhe Li**, Maochang Cai, and Rupeng Cao. *Language model fine-tuning for text classification in low-resource agglutinative languages*. Chinese invention patent ZL 2021 1 0277553.1.
 - Zunwang Ke, **Zhe Li**, Shikun Liu, Li Dai, and Huawei Han. *A knowledge-aware sentiment analysis method*. Chinese invention patent ZL 2021 1 0572656.0.
-- Chenyu Zhou, Xiuhong Li, and **Zhe Li**. *[A method for multimodal misinformation detection](https://patents.google.com/patent/CN117932391A/zh)*. Chinese patent application No. 202311511630.0.
+- Xiuhong Li, Chenyu Zhou, and **Zhe Li**. *[A method for multimodal misinformation detection](https://patents.google.com/patent/CN117932391A/zh)*. Chinese patent application No. 202311511630.0.
