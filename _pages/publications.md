@@ -11,6 +11,7 @@ redirect_from:
 
 📔 2027
 
+1. Zheng Cui, Wei Lu, Chen Pang, **Zhe Li**, and Lei Lyu, “No Action Is an Island: Reliable Relation Learning and Prototype Calibration for Zero-Shot Skeleton-Based Action Recognition,” [*The 41st AAAI Conference on Artificial Intelligence (AAAI-27)*](https://aaai.org/conference/aaai/aaai-27/), Montréal, Canada, 2027. *(Accepted.)*
 1. Junjiang Yuan, **Zhe Li**, and Tingbin Zhang, “[Towards robust remote sensing visual question answering with spectral expert adaptation and group-relative optimization](https://doi.org/10.1016/j.neunet.2026.109308),” *Neural Networks*, vol. 205, Art. no. 109308, 2027.
 
 📔 2026
