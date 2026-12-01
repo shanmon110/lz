@@ -17,6 +17,7 @@ Zhe Li’s postdoctoral appointment in Electrical Engineering at [Stanford Unive
 <h2 id="news"><span class="section-emoji" aria-hidden="true">📢</span> News</h2>
 
 - **Position update:** I will join [Stanford University](https://profiles.stanford.edu/332001) as a Postdoctoral Fellow in Electrical Engineering on January 4, 2027.
+- **Dec. 1, 2026:** Our paper *“No Action Is an Island: Reliable Relation Learning and Prototype Calibration for Zero-Shot Skeleton-Based Action Recognition”* received a recommendation for acceptance in the **[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)** review process. Congratulations to Zheng Cui and all co-authors!
 - **Nov. 7, 2026:** Invited to give a [talk on robust speaker representation learning](https://www.ncmmsc.org.cn/news/show.asp?id=49) and participate in the [Student Forum’s individual presentations and panel discussion](https://www.ncmmsc.org.cn/xslt/) at **NCMMSC 2026** in Hengqin, Zhuhai, China.
 - **Sep. 9, 2026:** 🎉 Our paper *[“ML-CIF: Multi-Layer Continuous Integrate-and-Fire for Text-Dependent Speaker Verification”](https://openreview.net/forum?id=eXDl5VWZmZ)* has been accepted for poster presentation at **IEEE SLT 2026**. Congratulations to Ruichen Zuo and all co-authors — see you in Palermo, Italy! 🇮🇹
 - **Dec. 2026:** Organizing the [Special Session on Trustworthy Speech and Audio AI at MMAsia 2026](https://mmasia2026.org/calls/special-session-trustworthy-speech-audio-ai/).
